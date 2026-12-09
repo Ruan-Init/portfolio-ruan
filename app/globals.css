@@ -57,19 +57,12 @@ body {
   opacity: 0.035;
 }
 
-/* Gradient text */
+/* Gradient text (static — sem animação) */
 .gradient-text {
   background: linear-gradient(135deg, #c9a44e, #e8c97a, #c9a44e, #6c8ce5);
-  background-size: 300% auto;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
-  animation: gradientShift 5s ease infinite;
-}
-
-@keyframes gradientShift {
-  0%, 100% { background-position: 0% center; }
-  50% { background-position: 100% center; }
 }
 
 /* Section fade animations */

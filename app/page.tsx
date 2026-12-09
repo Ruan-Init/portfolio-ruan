@@ -3,9 +3,10 @@
 import dynamic from "next/dynamic";
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
-import About from "@/components/About";
-import Technologies from "@/components/Technologies";
+import InteractiveProfile from "@/components/InteractiveProfile";
+import TechMatrix from "@/components/TechMatrix";
 import Projects from "@/components/Projects";
+import Journal from "@/components/Journal";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
 
@@ -21,9 +22,10 @@ export default function Home() {
       <ParticleBackground />
       <Navbar />
       <Hero />
-      <About />
-      <Technologies />
+      <InteractiveProfile />
+      <TechMatrix />
       <Projects />
+      <Journal />
       <Contact />
       <Footer />
     </main>

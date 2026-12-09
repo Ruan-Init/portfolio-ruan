@@ -3,16 +3,17 @@
 import { useEffect, useState, useCallback } from "react";
 
 const navLinks = [
-  { href: "#sobre", label: "Sobre" },
-  { href: "#tecnologias", label: "Skills" },
-  { href: "#projetos", label: "Projetos" },
+  { href: "#perfil", label: "Perfil" },
+  { href: "#tech", label: "Tech Matrix" },
+  { href: "#trabalhos", label: "Trabalhos" },
+  { href: "#diario", label: "Diário" },
   { href: "#contato", label: "Contato" },
 ];
 
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
-  const [activeSection, setActiveSection] = useState("#sobre");
+  const [activeSection, setActiveSection] = useState("#perfil");
 
   useEffect(() => {
     let ticking = false;

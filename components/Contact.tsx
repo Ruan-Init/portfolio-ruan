@@ -19,24 +19,18 @@ export default function Contact() {
     return Object.keys(newErrors).length === 0;
   };
 
-  const handleSubmit = async (e: React.FormEvent) => {
+  const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     if (!validate()) return;
-    setStatus("sending");
-    try {
-      const res = await fetch("/api/contact", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(formData),
-      });
-      if (!res.ok) throw new Error("Failed");
-      setStatus("sent");
-      setFormData({ name: "", email: "", message: "" });
-      setTimeout(() => setStatus("idle"), 5000);
-    } catch {
-      setStatus("error");
-      setTimeout(() => setStatus("idle"), 5000);
-    }
+    // Não há servidor de envio: abre o cliente de e-mail com a mensagem pronta.
+    const subject = encodeURIComponent(`Contato pelo portfólio — ${formData.name}`);
+    const body = encodeURIComponent(
+      `${formData.message}\n\n— ${formData.name} (${formData.email})`,
+    );
+    window.location.href = `mailto:ruan.espindola17@gmail.com?subject=${subject}&body=${body}`;
+    setStatus("sent");
+    setFormData({ name: "", email: "", message: "" });
+    setTimeout(() => setStatus("idle"), 5000);
   };
 
   return (
@@ -44,7 +38,7 @@ export default function Contact() {
       <div className="max-w-6xl mx-auto">
         {/* Header */}
         <div className="flex flex-col sm:flex-row sm:items-end gap-4 mb-20">
-          <span className="font-mono text-gold/50 text-xs tracking-[0.3em] uppercase">04</span>
+          <span className="font-mono text-gold/50 text-xs tracking-[0.3em] uppercase">05</span>
           <h2 className="font-display font-extrabold text-4xl sm:text-5xl md:text-6xl tracking-tight text-white">
             Contato
           </h2>
@@ -153,7 +147,7 @@ export default function Contact() {
               {status === "sent" && (
                 <div className="p-3 border border-green-500/20 rounded-lg bg-green-500/5 flex items-center gap-2">
                   <CheckCircleIcon className="w-4 h-4 text-green-400" />
-                  <span className="text-green-400 text-sm">Mensagem enviada! Responderemos em breve.</span>
+                  <span className="text-green-400 text-sm">Abrindo seu aplicativo de e-mail com a mensagem pronta.</span>
                 </div>
               )}
               {status === "error" && (
