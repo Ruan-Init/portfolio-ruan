@@ -49,12 +49,21 @@ export const metadata: Metadata = {
     description:
       "Desenvolvedor Frontend especializado em React, Next.js e TypeScript.",
     siteName: "Ruan Espindola",
+    images: [
+      {
+        url: "https://portfolio-ruan-five.vercel.app/og-image.png",
+        width: 1200,
+        height: 630,
+        alt: "Ruan Carlos — Desenvolvedor Frontend",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
     title: "Ruan Espindola — Desenvolvedor Frontend",
     description:
       "Desenvolvedor Frontend especializado em React, Next.js e TypeScript.",
+    images: ["https://portfolio-ruan-five.vercel.app/og-image.png"],
   },
   robots: {
     index: true,
