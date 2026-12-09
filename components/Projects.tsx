@@ -47,8 +47,9 @@ const featured = [
   },
   {
     name: "Kalango Café",
-    description: "Loja de cafés especiais de Brasília.",
-    tech: ["TypeScript", "WordPress", "WooCommerce"],
+    description:
+      "Loja virtual de cafés especiais com área do cliente, clube de assinatura e painel de gestão.",
+    tech: ["React", "TypeScript", "Vite"],
     url: "https://kalango-one.vercel.app",
     image: "https://kalango-one.vercel.app/og-image.png",
     github: "https://github.com/Ruan-Init/Kalango",
