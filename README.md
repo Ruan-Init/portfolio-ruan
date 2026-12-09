@@ -2,6 +2,8 @@
 
 Portfólio pessoal desenvolvido com **Next.js 16**, **TypeScript**, **Tailwind CSS** e **Three.js**.
 
+🌐 **Demo online:** https://portfolio-ruan-five.vercel.app/
+
 ## 🌟 Visão geral
 
 Esta aplicação apresenta o perfil de desenvolvedor de Ruan Espindola com animações, seção de projetos, tecnologias utilizadas e um formulário de contato com botões para e-mail e WhatsApp.
@@ -16,8 +18,7 @@ Esta aplicação apresenta o perfil de desenvolvedor de Ruan Espindola com anima
 - **Next.js 16** (App Router)
 - **React 18** + **TypeScript**
 - **Tailwind CSS**
-- **Three.js** / **@react-three/fiber** / **@react-three/drei**
-- **Framer Motion**
+- **Three.js** (fundo de partículas em WebGL, usado diretamente)
 - **Lucide React**
 
 ## 📥 Como usar
@@ -60,7 +61,8 @@ portfolio-ruan/
 │   ├── Navbar.tsx
 │   ├── ParticleBackground.tsx
 │   ├── Projects.tsx
-│   └── Technologies.tsx
+│   ├── Technologies.tsx
+│   └── icons.tsx
 ├── public/
 │   └── robots.txt
 ├── package.json
